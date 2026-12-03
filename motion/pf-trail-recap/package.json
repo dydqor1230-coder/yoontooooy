@@ -1,0 +1,18 @@
+{
+  "name":"pf-trail-recap",
+  "version":"1.0.0",
+  "private":true,
+  "type":"module",
+  "scripts":{
+    "test":"node --test src/timing.test.mjs",
+    "render":"node scripts/render.mjs"
+  },
+  "dependencies":{
+    "remotion":"4.0.484",
+    "@remotion/cli":"4.0.484",
+    "@remotion/renderer":"4.0.484",
+    "@remotion/bundler":"4.0.484",
+    "react":"19.2.7",
+    "react-dom":"19.2.7"
+  }
+}
